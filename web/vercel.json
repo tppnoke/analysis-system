@@ -1,0 +1,12 @@
+{
+  "buildCommand": "cd web && npm install && npm run build",
+  "outputDirectory": "web/.next",
+  "devCommand": "cd web && npm run dev",
+  "installCommand": "cd web && npm install",
+  "framework": "nextjs",
+  "regions": ["sin1"],
+  "env": {
+    "QWEN_API_KEY": "@qwen_api_key"
+  }
+}
+

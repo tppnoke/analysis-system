@@ -1,0 +1,12 @@
+{
+  "name": "analysis-system",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "ws-server": "node server/websocket-server.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
+

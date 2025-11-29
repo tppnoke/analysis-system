@@ -1,0 +1,22 @@
+# Vercel 部署忽略文件
+
+# 开发环境
+.env.local
+.env.development
+
+# Node modules
+node_modules
+
+# 测试文件
+**/*.test.ts
+**/*.test.tsx
+**/*.spec.ts
+**/*.spec.tsx
+
+# 文档
+*.md
+!README.md
+
+# 其他
+.DS_Store
+
